@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npx vitest *)",
+      "Bash(sed 's/const MODE = .buggy./const MODE = '\"'\"'fixed'\"'\"'/' src/lib/runStatusHandler.test.js)",
+      "Bash(cp /tmp/t.test.js src/lib/_fixed.test.js)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173/ -o /dev/null -w \"HTTP %{http_code}\\\\n\")",
+      "Bash(jobs -l)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
